@@ -1,0 +1,116 @@
+[
+    {
+        "section": "Abstract",
+        "start": 401
+    },
+    {
+        "section": "Introduction",
+        "start": 1307
+    },
+    {
+        "section": "Background",
+        "start": 3924
+    },
+    {
+        "section": "ModelArchitecture",
+        "start": 5556
+    },
+    {
+        "section": "WhySelf-Attention",
+        "start": 14392
+    },
+    {
+        "section": "Training",
+        "start": 17241
+    },
+    {
+        "section": "Results",
+        "start": 19750
+    },
+    {
+        "section": "Conclusion",
+        "start": 23171
+    },
+    {
+        "section": "References",
+        "start": 24286
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.1 EncoderandDecoderStacks",
+        "start": 6212
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.2 Attention",
+        "start": 7462
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.2.1 ScaledDot-ProductAttention",
+        "start": 7758
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.2.2 Multi-HeadAttention",
+        "start": 9279
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.2.3 ApplicationsofAttentioninourModel",
+        "start": 10585
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.3 Position-wiseFeed-ForwardNetworks",
+        "start": 11639
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.4 EmbeddingsandSoftmax",
+        "start": 12244
+    },
+    {
+        "section": "ModelArchitecture",
+        "subsection": "3.5 PositionalEncoding",
+        "start": 12705
+    },
+    {
+        "section": "Table1: Maximumpathlengths,per-layercomplexityandminimumnumberofsequentialoperations",
+        "subsection": "5.1 TrainingDataandBatching",
+        "start": 17303
+    },
+    {
+        "section": "Table1: Maximumpathlengths,per-layercomplexityandminimumnumberofsequentialoperations",
+        "subsection": "5.2 HardwareandSchedule",
+        "start": 17860
+    },
+    {
+        "section": "Table1: Maximumpathlengths,per-layercomplexityandminimumnumberofsequentialoperations",
+        "subsection": "5.3 Optimizer",
+        "start": 18222
+    },
+    {
+        "section": "Table1: Maximumpathlengths,per-layercomplexityandminimumnumberofsequentialoperations",
+        "subsection": "5.4 Regularization",
+        "start": 18632
+    },
+    {
+        "section": "Table2: TheTransformerachievesbetterBLEUscoresthanpreviousstate-of-the-artmodelsonthe",
+        "start": 18963
+    },
+    {
+        "section": "theinputsequencecenteredaroundtherespectiveoutputposition. Thiswouldincreasethemaximum",
+        "subsection": "6.1 MachineTranslation",
+        "start": 19760
+    },
+    {
+        "section": "theinputsequencecenteredaroundtherespectiveoutputposition. Thiswouldincreasethemaximum",
+        "subsection": "6.2 ModelVariations",
+        "start": 21216
+    },
+    {
+        "section": "Table3: VariationsontheTransformerarchitecture. Unlistedvaluesareidenticaltothoseofthebase",
+        "start": 21867
+    }
+]
