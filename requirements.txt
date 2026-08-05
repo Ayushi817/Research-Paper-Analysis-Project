@@ -1,0 +1,11 @@
+flask
+python-dotenv
+pdfplumber
+langchain-groq
+langchain-huggingface
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-classic
+faiss-cpu
+sentence-transformers
